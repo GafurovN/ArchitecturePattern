@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Architecture Patterns</string>
+    <string name="comparison_description">Use the same controls to compare how four Android architectures update independent counters.</string>
+    <string name="mvc">MVC · Model–View–Controller</string>
+    <string name="mvc_flow">The controller handles the click, updates the model, and refreshes the view.</string>
+    <string name="mvp">MVP · Model–View–Presenter</string>
+    <string name="mvp_flow">The view forwards the click. The presenter updates the model and calls the view to display the count.</string>
+    <string name="mvvm">MVVM · Model–View–ViewModel</string>
+    <string name="mvvm_flow">The ViewModel updates the model and publishes the count. The view observes the value.</string>
+    <string name="mvi">MVI · Model–View–Intent</string>
+    <string name="mvi_flow">The view dispatches an intent. The reducer produces a new state, and the view renders it.</string>
+    <string name="decrement">−</string>
+    <string name="increment">+</string>
+    <string name="counter_value">%1$d</string>
+    <string name="decrement_description">Decrease %1$s counter</string>
+    <string name="increment_description">Increase %1$s counter</string>
+</resources>
